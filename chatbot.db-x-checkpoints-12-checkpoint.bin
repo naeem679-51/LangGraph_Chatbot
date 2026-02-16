@@ -1,0 +1,20 @@
+‡¡v¢tsÙ 2026-01-27T02:48:22.719308+00:00¢idÙ$1f0fb2aa-531e-6212-8004-be566b4cef80®channel_values¨messages”Ç¿”½langchain_core.messages.human¬HumanMessage†§contentµHi, my name is Monica±additional_kwargs€±response_metadata€¤type¥human¤nameÀ¢idÙ$485b4f20-ef88-4e5c-907f-a807697f152f³model_validate_jsonÈè”ºlangchain_core.messages.ai©AIMessage‰§contentÚ<|im_start|>system
+You are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>
+<|im_start|>user
+Hi, my name is Monica<|im_end|>
+<|im_start|>assistant
+Hello Monica! I'm Qwen, an AI language model created by Alibaba Cloud. How can I assist you today?±additional_kwargs€±response_metadata€¤type¢ai¤nameÀ¢idÙ.lc_run--019bfd59-850a-7ff2-89a4-ee58c7cf55d6-0ªtool_calls²invalid_tool_calls®usage_metadataÀ³model_validate_jsonÇ¹”½langchain_core.messages.human¬HumanMessage†§content¯what is my name±additional_kwargs€±response_metadata€¤type¥human¤nameÀ¢idÙ$8397d3c8-afb1-4ea0-b582-7c7e88deeb49³model_validate_jsonÈñ”ºlangchain_core.messages.ai©AIMessage‰§contentÚ<|im_start|>system
+You are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>
+<|im_start|>user
+Hi, my name is Monica<|im_end|>
+<|im_start|>assistant
+<|im_start|>system
+You are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>
+<|im_start|>user
+Hi, my name is Monica<|im_end|>
+<|im_start|>assistant
+Hello Monica! I'm Qwen, an AI language model created by Alibaba Cloud. How can I assist you today?<|im_end|>
+<|im_start|>user
+what is my name<|im_end|>
+<|im_start|>assistant
+Your name is Monica.±additional_kwargs€±response_metadata€¤type¢ai¤nameÀ¢idÙ.lc_run--019bfd5a-1fed-7210-bf04-f316e21f4591-0ªtool_calls²invalid_tool_calls®usage_metadataÀ³model_validate_json°channel_versionsƒ©__start__Ù300000000000000000000000000000005.0.7020073872236857¨messagesÙ400000000000000000000000000000006.0.22157309268083603³branch:to:chat_nodeÙ400000000000000000000000000000006.0.22157309268083603­versions_seenƒ©__input__€©__start__©__start__Ù300000000000000000000000000000004.0.4896511620760319©chat_node³branch:to:chat_nodeÙ300000000000000000000000000000005.0.7020073872236857°updated_channels‘¨messages
